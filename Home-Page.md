@@ -1,1 +1,1 @@
-Welcome to the natura wiki!
+Welcome to the natura wiki Home Page!
